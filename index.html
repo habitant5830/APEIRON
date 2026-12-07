@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>APEIRON</title>
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    <link rel="stylesheet" href="/styles/style.css" />
+    <script src="/js/theme.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="/">
+          <img src="/images/favicon.png" alt="" />
+          <span>APEIRON</span>
+        </a>
+
+        <div class="appearance-controls">
+          <button
+            class="theme-toggle"
+            id="mode-toggle"
+            type="button"
+            aria-label="Switch colour mode"
+            title="Switch colour mode"
+          >
+            <img id="mode-icon" src="/images/dark.png" alt="" />
+          </button>
+
+          <div class="palette-picker">
+            <button
+              class="palette-toggle"
+              id="palette-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="palette-menu"
+            >
+              <span>Palette</span>
+              <span class="palette-chevron" aria-hidden="true">⌄</span>
+            </button>
+
+            <div class="palette-menu" id="palette-menu" hidden>
+              <div class="palette-menu-header">
+                <span id="palette-mode-label">Light themes</span>
+                <span id="palette-count">100 palettes</span>
+              </div>
+              <div class="palette-list" id="palette-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <div class="home-intro">
+        <img src="/images/home-logo.png" alt="APEIRON" />
+        <h1>APEIRON</h1>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 APEIRON</p>
+      </div>
+    </footer>
+  </body>
+</html>
